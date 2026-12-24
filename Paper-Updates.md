@@ -5,7 +5,7 @@
 
 *Updated December 2026*
 
-Following a self-review of the published paper, we have prepared an updated version to correct a figure assembly error, several derived metric entries, and minor textual details. All reported BA and ASR results of our method remain unchanged, and the main conclusions of the paper are unaffected.
+Following a self-review of the published paper, we have prepared an [updated version of the paper](https://raw.githubusercontent.com/wiki/AntigoneRandy/QCB-LACPDA/paper/LAC-ICML2024-revised.pdf) to correct a figure assembly error, several derived metric entries, and minor textual details. All reported BA and ASR results of our method remain unchanged, and the main conclusions of the paper are unaffected.
 
 ### 1. Figure 4(b) (t-SNE Visualization)
 
